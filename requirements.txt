@@ -1,0 +1,7 @@
+openai
+sentence-transformers
+pandas
+numpy
+scikit-learn
+google-play-scraper
+tqdm
